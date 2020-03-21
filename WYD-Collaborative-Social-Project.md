@@ -1,7 +1,7 @@
 
 Table
 
-WYD is an app that facilitates online social interactions.  Born during the Covid-19 "Corona Virus", during which many people are feeling isolated, WYD's mission is to promote healthy social media...as well as stave off boredom.
+WYD is an app that facilitates online social interaction.  Born during the Covid-19 "Corona" Virus, a time in which many people feel isolated, WYD's mission is to promote healthy social media use by connecting people to common activities and networks as well as an educational project where people interested in STEM subjects can get hands-on experience...not to mention a way to stave off boredom.
 
 ## You Can Contribute -- Meet New People and Learn New Skills
 
